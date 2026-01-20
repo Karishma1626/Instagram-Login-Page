@@ -1,0 +1,123 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 60px;
+}
+.left {
+  width: 500px;
+}
+.right {
+  width: 300px;
+}
+.logo {
+  text-align: center;
+  font-family: cursive;
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+.login-box {
+  background: white;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+input {
+  padding: 12px;
+  background: white;
+  border: 1px solid #333;
+  border-radius: 5px;
+  color: grey;
+}
+
+.login-btn {
+  background: #4c5cff;
+  border: none;
+  padding: 10px;
+  color: #fff;
+  border-radius: 5px;
+}
+
+.fb-login {
+  color: #3b82f6;
+  text-align: center;
+  text-decoration: none;
+}
+
+.forgot {
+  color: black;
+  text-align: center;
+  font-size: 14px;
+  text-decoration: none;
+}
+.signup-box {
+  text-align: center;
+  margin-top: 20px;
+  background: white;
+  padding: 15px;
+}
+
+.signup-box a {
+  color: #3b82f6;
+  text-decoration: none;
+}
+.details {
+  
+  width: 100%;
+
+  display: flex;
+  justify-content: space-between;
+
+  padding: 0px 100px;
+}
+.nav1 {
+  display: flex;
+  flex-wrap: wrap;
+
+  justify-content: center;
+  gap: 19px;
+
+  font-family: "Raleway", sans-serif;
+}
+a {
+  text-decoration: none;
+  color: black;
+}
+.details1 {
+ 
+  width: 100%;
+
+  display: flex;
+  justify-content: space-between;
+
+  padding: 0px 600px;
+}
+.nav2 {
+  display: flex;
+  flex-wrap: wrap;
+
+  justify-content: center;
+  gap: 20px;
+
+  font-family: "Raleway", sans-serif;
+}
+.eng {
+  text-decoration: none;
+  color: black;
+}
+.details1 .nav2 .eng{
+  margin-top: 20px;
+}
+@media(width<300px){
+   img{
+    opacity: 0;
+   }
+}
